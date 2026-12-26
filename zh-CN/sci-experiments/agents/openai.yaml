@@ -1,0 +1,13 @@
+interface:
+  display_name: "科研实验设计与执行"
+  short_description: "设计、执行和复核科研实验，依据原始记录解释结果与工程意义"
+  default_prompt: "请用 $sci-experiments 根据研究问题和已有记录完成我指定的实验工作，区分计划、实际结果和已验证的判断。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true

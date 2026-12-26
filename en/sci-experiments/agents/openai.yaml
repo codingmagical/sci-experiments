@@ -1,0 +1,13 @@
+interface:
+  display_name: "Scientific Experiment Design and Execution"
+  short_description: "Plan, run and verify experiments against stated criteria"
+  default_prompt: "Use $sci-experiments to complete the requested stage of my study and distinguish plans, observed results and verified findings."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true
