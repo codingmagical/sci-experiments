@@ -24,7 +24,7 @@ Both editions use the same invocation name. Choose one. To install the English e
 $skill-installer Install the skill at https://github.com/codingmagical/sci-experiments/tree/main/en/sci-experiments
 ```
 
-For a manual install, copy the entire `en/sci-experiments/` or `zh-CN/sci-experiments/` folder into ``/.agents/skills/` for your account or `.agents/skills/` in a project. The user-level entry point should be ``/.agents/skills/sci-experiments/SKILL.md`. Back up an existing copy before updating and avoid duplicates in other skill roots.
+For a manual install, copy the entire `en/sci-experiments/` or `zh-CN/sci-experiments/` folder into `~/.agents/skills/` for your account or `.agents/skills/` in a project. The user-level entry point should be `~/.agents/skills/sci-experiments/SKILL.md`. Back up an existing copy before updating and avoid duplicates in other skill roots.
 
 ## Choose a stage
 

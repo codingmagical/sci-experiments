@@ -126,7 +126,7 @@ Judge sufficiency by the question, variability and intended use. A single win or
 
 ## Report and deliver
 
-Report measurements first in plain Chinese, including the comparison, size of change and engineering implication. Give the actual denominator, source and type of evidence. Explain whether the hypothesis is supported, contradicted or unresolved. A completed valid negative study can close. Separate failed runs, missing measurements and performance targets missed.
+Report measurements first in plain language (English for this edition unless another language is requested), including the comparison, size of change and engineering implication. Give the actual denominator, source and type of evidence. Explain whether the hypothesis is supported, contradicted or unresolved. A completed valid negative study can close. Separate failed runs, missing measurements and performance targets missed.
 
 Make reports self-contained. Omit working shorthand, lengthy speculative risk lists, imagined objections and repeated plans.
 

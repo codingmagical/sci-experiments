@@ -23,7 +23,7 @@ $sci-experiments 只设计实验。我要判断多智能体协作能否提高管
 $skill-installer 请从 https://github.com/codingmagical/sci-experiments/tree/main/zh-CN/sci-experiments 安装这个技能。
 ```
 
-手动安装时，下载仓库，将完整的 `zh-CN/sci-experiments/` 或 `en/sci-experiments/` 目录复制到 ``/.agents/skills/`。仅供单个项目使用时放入项目的 `.agents/skills/`。确认目标文件是 ``/.agents/skills/sci-experiments/SKILL.md`。更新时先备份已有同名目录，避免在多个技能根目录重复安装。
+手动安装时，下载仓库，将完整的 `zh-CN/sci-experiments/` 或 `en/sci-experiments/` 目录复制到 `~/.agents/skills/`。仅供单个项目使用时放入项目的 `.agents/skills/`。确认目标文件是 `~/.agents/skills/sci-experiments/SKILL.md`。更新时先备份已有同名目录，避免在多个技能根目录重复安装。
 
 ## 按研究阶段使用
 
