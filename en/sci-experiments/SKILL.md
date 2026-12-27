@@ -1,6 +1,6 @@
 ---
 name: sci-experiments
-description: "Plan, run, troubleshoot and verify scientific experiments, including simulations, training, baselines and ablations. Use paper-writing for manuscripts and software-development for general application work."
+description: "Plan, run, troubleshoot and verify scientific experiments, including simulations, training, baselines and ablations."
 ---
 
 # Scientific experiment design and execution

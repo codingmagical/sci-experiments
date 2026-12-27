@@ -1,6 +1,6 @@
 ---
 name: sci-experiments
-description: "用于科研选题、实验方案设计、仿真、训练、基线与消融、实验执行、排障和结果复核。撰写或润色稿件用 paper-writing，通用软件开发用 software-development。"
+description: "用于科研选题、实验方案设计、仿真、训练、基线与消融、实验执行、排障和结果复核。"
 ---
 
 # 科研实验设计与执行
